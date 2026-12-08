@@ -1,0 +1,21 @@
+# Data / model artifacts (keep code only)
+*.pickle
+*.pkl
+*.joblib
+*.npy
+*.npz
+*.dat
+*.csv
+*.xlsx
+*.parquet
+*.db
+*.sqlite
+topic_models/
+data/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
